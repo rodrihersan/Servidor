@@ -1,0 +1,16 @@
+info:
+  name: Eliminar una reserva inexistente
+  type: http
+  seq: 25
+
+http:
+  method: DELETE
+  url: localhost:8080/api/reservas/9998
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

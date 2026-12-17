@@ -1,0 +1,16 @@
+info:
+  name: . Eliminar una reserva existente (deberia dar 200 o 204)
+  type: http
+  seq: 24
+
+http:
+  method: DELETE
+  url: localhost:8080/api/reservas/1
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

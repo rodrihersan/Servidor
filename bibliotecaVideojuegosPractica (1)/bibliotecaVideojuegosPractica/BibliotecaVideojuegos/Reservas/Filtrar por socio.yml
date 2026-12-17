@@ -1,0 +1,20 @@
+info:
+  name: Filtrar por socio
+  type: http
+  seq: 3
+
+http:
+  method: GET
+  url: localhost:8080/api/reservas?idSocio=1
+  params:
+    - name: idSocio
+      value: "1"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,24 @@
+info:
+  name: Máximo de 2 reservas pendientes por desarrolladora
+  type: http
+  seq: 22
+
+http:
+  method: POST
+  url: localhost:8080/api/reservas
+  body:
+    type: json
+    data: |-
+      {
+        "idSocio": 1,
+        "idVideojuego": 2,
+        "diasEspera": 7
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

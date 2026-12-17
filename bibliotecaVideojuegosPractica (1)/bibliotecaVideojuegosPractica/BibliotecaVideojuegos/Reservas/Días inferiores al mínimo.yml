@@ -1,0 +1,24 @@
+info:
+  name: Días inferiores al mínimo
+  type: http
+  seq: 12
+
+http:
+  method: POST
+  url: localhost:8080/api/reservas
+  body:
+    type: json
+    data: |-
+      {
+          "idSocio": 1,
+          "idVideojuego": 5,
+          "diasEspera": 0
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,22 @@
+info:
+  name: Untitled 1
+  type: http
+  seq: 7
+
+http:
+  method: PUT
+  url: http://localhost:8080/api/reservas/2
+  body:
+    type: json
+    data: |-
+      {
+          "diasEspera": 5
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

@@ -1,0 +1,20 @@
+info:
+  name: Filtrar por estado inválido
+  type: http
+  seq: 8
+
+http:
+  method: GET
+  url: http://localhost:8080/api/reservas?estado=INVENTADO
+  params:
+    - name: estado
+      value: INVENTADO
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

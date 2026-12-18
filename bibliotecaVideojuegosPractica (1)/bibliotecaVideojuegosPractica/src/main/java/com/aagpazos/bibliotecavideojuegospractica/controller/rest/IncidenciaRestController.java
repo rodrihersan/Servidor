@@ -31,8 +31,7 @@ public class IncidenciaRestController {
             @RequestParam(required = false) LocalDate fechaHasta) {
 
         return ResponseEntity.ok(
-                incidenciaService.listar(
-                        idCopia, idSocio, gravedad, estado, fechaDesde, fechaHasta));
+                incidenciaService.listar(idCopia, idSocio, gravedad, estado, fechaDesde, fechaHasta));
     }
 
     // GET: BUSCAR POR ID
@@ -73,11 +72,11 @@ public class IncidenciaRestController {
     }
 
     // DELETE: ELIMINAR
-    @DeleteMapping("/{id}")
-    public ResponseEntity<Void> eliminar(@PathVariable int id) {
+        @DeleteMapping("/{id}")
+        public ResponseEntity<Void> eliminar(@PathVariable int id) {
 
-        incidenciaService.eliminar(id);
+            incidenciaService.eliminar(id);
 
-        return new ResponseEntity<>(HttpStatus.NO_CONTENT);
-    }
+            return new ResponseEntity<>(HttpStatus.NO_CONTENT);
+        }
 }

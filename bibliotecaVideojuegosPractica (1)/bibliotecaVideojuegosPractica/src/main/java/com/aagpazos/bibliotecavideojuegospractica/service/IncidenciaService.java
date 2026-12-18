@@ -62,7 +62,7 @@ public class IncidenciaService {
         if (gravedad != null && (gravedad < GRAVEDAD_MINIMA
                 || gravedad > GRAVEDAD_MAXIMA)) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST,
-                    "La gravedad debe estar entre 1 y 3"); // HTTP 400
+                    "La gravedad debe estar entre 1 y 3");
         }
 
         if (estado != null && !esEstadoValido(estado)) {
